@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FPS &amp; Touch Optimizer</string>
+    <string name="btn_refresh">Áp dụng tối ưu màn hình</string>
+    <string name="btn_overlay">Bật/Tắt overlay FPS</string>
+    <string name="touch_title">Mức tinh chỉnh cảm ứng</string>
+    <string name="sens_title">Độ nhạy con trỏ (×1000)</string>
+    <string name="debounce_title">Debounce chạm (ms)</string>
+    <string name="smooth_title">Làm mượt chuyển động (0–100)</string>
+    <string name="status_idle">Sẵn sàng</string>
+</resources>
