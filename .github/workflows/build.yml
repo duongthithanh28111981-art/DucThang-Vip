@@ -22,17 +22,13 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Install Android SDK packages
+      - name: Install Android SDK
         run: |
           yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null
           $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager "platforms;android-34" "build-tools;34.0.0" > /dev/null
 
-      # BƯỚC QUAN TRỌNG: Tự động tạo lại Gradle Wrapper
-      - name: Download Gradle Wrapper
-        run: gradle wrapper --gradle-version 8.7
-
-      - name: Build debug APK
-        run: ./gradlew :app:assembleDebug --stacktrace --no-daemon
+      - name: Build with Gradle
+        run: gradle assembleDebug --stacktrace --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
